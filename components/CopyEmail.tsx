@@ -8,7 +8,7 @@ export function CopyEmail() {
       <button
         type="button"
         id="copy-email"
-        className="btn btn-ghost"
+        className="action"
         aria-label="Copy email address"
         data-email={identity.email}
       >

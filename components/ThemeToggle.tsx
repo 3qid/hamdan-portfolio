@@ -8,7 +8,7 @@ export function ThemeToggle() {
       <button
         type="button"
         id="theme-toggle"
-        className="tag cursor-pointer bg-transparent"
+        className="meta-btn"
         aria-label="Theme: auto. Click to change colour mode."
       >
         Theme: auto
