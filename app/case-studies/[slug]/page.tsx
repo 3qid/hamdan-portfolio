@@ -60,8 +60,9 @@ export default async function CaseStudyPage({ params }: Params) {
           <Image
             src={project.screenshot}
             alt={`Screenshot of the ${project.title} live application`}
-            width={1440}
-            height={900}
+            width={1200}
+            height={750}
+            sizes="(max-width: 1024px) 100vw, 1180px"
             priority
             fetchPriority="high"
           />

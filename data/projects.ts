@@ -41,7 +41,7 @@ export const featuredProjects: CaseStudy[] = [
     featured: true,
     liveUrl: "https://larnce-store.vercel.app",
     repoUrl: "https://github.com/3qid/larnce-store",
-    screenshot: "/screenshots/larnce-store.png",
+    screenshot: "/screenshots/larnce-store.webp",
     role: "Solo implementation",
     stack: [
       "Next.js 16",
@@ -91,7 +91,7 @@ export const featuredProjects: CaseStudy[] = [
     featured: true,
     liveUrl: "https://pastevin.onrender.com",
     repoUrl: "https://github.com/3qid/pasteVIN",
-    screenshot: "/screenshots/pastevin.png",
+    screenshot: "/screenshots/pastevin.webp",
     role: "Solo implementation",
     stack: [
       "React 19",
@@ -140,7 +140,7 @@ export const featuredProjects: CaseStudy[] = [
     featured: true,
     liveUrl: "https://cineflex-46p2.onrender.com/",
     repoUrl: "https://github.com/3qid/cineflex",
-    screenshot: "/screenshots/cineflex.png",
+    screenshot: "/screenshots/cineflex.webp",
     role: "Solo implementation",
     stack: [
       "React 19",
@@ -184,7 +184,7 @@ export const moreWork: MoreWork[] = [
     title: "CarShift",
     blurb:
       "Used-car marketplace with React, Express, MongoDB/JWT and a server-owned valuation engine with salvage-aware pricing breakdowns. Local full-stack implementation; source is not published and there is no public deployment for this codebase yet.",
-    screenshot: "/screenshots/carshift.png",
+    screenshot: "/screenshots/carshift.webp",
     tag: "Full-stack · local project",
   },
   {
@@ -193,7 +193,7 @@ export const moreWork: MoreWork[] = [
       "React + Express + MongoDB chat app with JWT auth; recipe responses come from the external Google Gemini API, not a trained model.",
     liveUrl: "https://chefgpt-l488.onrender.com/",
     repoUrl: "https://github.com/3qid/ChefGpt-project",
-    screenshot: "/screenshots/chefgpt.png",
+    screenshot: "/screenshots/chefgpt.webp",
     tag: "Full-stack · external AI API",
   },
   {
@@ -202,7 +202,7 @@ export const moreWork: MoreWork[] = [
       "Experimental skin-lesion classifier. Fine-tuned EfficientNet-B0 on HAM10000; saved test accuracy 0.7426, macro-F1 0.6159, melanoma recall 0.6090. Research prototype, never diagnostic.",
     liveUrl: "https://dermaguard-dee7.onrender.com/",
     repoUrl: "https://github.com/3qid/dermaguard",
-    screenshot: "/screenshots/dermaguard.png",
+    screenshot: "/screenshots/dermaguard.webp",
     tag: "ML · trained model · experimental",
   },
   {
@@ -211,7 +211,7 @@ export const moreWork: MoreWork[] = [
       "Team security project (XGBoost + frozen SecureBERT2.0 + Sigma-style rules). My part: FastAPI request/response contract connecting the scoring backend to the Streamlit analyst dashboard.",
     liveUrl: "https://sentinel-lolbins.onrender.com/",
     repoUrl: "https://github.com/3qid/SentinelLOLBins",
-    screenshot: "/screenshots/sentinel.png",
+    screenshot: "/screenshots/sentinel.webp",
     tag: "Team · FastAPI integration",
   },
   {
@@ -220,7 +220,7 @@ export const moreWork: MoreWork[] = [
       "Team computer-vision research demo. My part: full implementation in this repo (pretrained feature extractors + trained temporal head). Held-out test accuracy 0.7203; the 85% target was not met.",
     liveUrl: "https://shoplifting-event-recognition.onrender.com/",
     repoUrl: "https://github.com/3qid/shoplifting-event-recognition",
-    screenshot: "/screenshots/cctv.png",
+    screenshot: "/screenshots/cctv.webp",
     tag: "Team research · CV",
   },
   {

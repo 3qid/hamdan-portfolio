@@ -87,8 +87,9 @@ export default function HomePage() {
                     <Image
                       src={p.screenshot}
                       alt={`Screenshot of the ${p.title} live application`}
-                      width={1440}
-                      height={900}
+                      width={1200}
+                      height={750}
+                      sizes="(max-width: 1024px) 100vw, 58vw"
                       priority={i === 0}
                     />
                   </Link>
