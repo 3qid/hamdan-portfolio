@@ -3,7 +3,7 @@ import { featuredProjects } from "@/data/projects";
 
 export const dynamic = "force-static";
 
-const base = "https://hamdan-portfolio.vercel.app";
+const base = "https://3qid.github.io";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [

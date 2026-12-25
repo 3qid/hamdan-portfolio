@@ -7,7 +7,7 @@ const space = Space_Grotesk({ subsets: ["latin"], variable: "--font-space", disp
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://hamdan-portfolio.vercel.app"),
+  metadataBase: new URL("https://3qid.github.io"),
   title: {
     default: `${identity.name} — ${identity.role} · Dubai, UAE`,
     template: `%s — ${identity.name}`,
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     title: `${identity.name} — ${identity.role} · Dubai, UAE`,
     description:
       "Full-stack web apps with React, TypeScript, Node.js and real databases. Selected work: Larnce Store, pasteVIN, CineFlex.",
-    url: "https://hamdan-portfolio.vercel.app",
+    url: "https://3qid.github.io",
     siteName: identity.name,
     images: [{ url: "/og.png", width: 1200, height: 630, alt: `${identity.name} — ${identity.role}` }],
   },
